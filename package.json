@@ -1,5 +1,5 @@
 {
-    "name": "node-omnibus-server",
+    "name": "@iflow-mcp/mcp-node-omnibus-server",
     "version": "1.0.0",
     "description": "Comprehensive Node.js development MCP server",
     "type": "module",
